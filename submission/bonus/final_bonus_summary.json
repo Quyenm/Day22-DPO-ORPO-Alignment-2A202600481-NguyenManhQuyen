@@ -1,0 +1,19 @@
+{
+  "status": {
+    "beta_sweep": "pending",
+    "full_mmlu": "done",
+    "cross_judge": "skipped",
+    "wandb": "failed: RuntimeError: WANDB_API_KEY missing",
+    "hf_push": "failed: RuntimeError: HF_TOKEN missing",
+    "gguf": "failed: RuntimeError: Failed to save model: "
+  },
+  "expected_bonus_cap": 20,
+  "notes": [
+    "β-sweep requires beta_sweep=done and reflection analysis >=100 words.",
+    "HF push requires hf_push=done and a public/model-card link.",
+    "W&B requires wandb=done and a public run link.",
+    "Cross-judge requires both OpenAI and Anthropic keys.",
+    "Full MMLU requires full_mmlu=done.",
+    "GGUF is best-effort on T4; run BigGPU/local if this fails."
+  ]
+}

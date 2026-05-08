@@ -1,0 +1,8 @@
+{
+  "beta_sweep": "pending",
+  "full_mmlu": "done",
+  "cross_judge": "skipped",
+  "wandb": "failed: RuntimeError: WANDB_API_KEY missing",
+  "hf_push": "failed: RuntimeError: HF_TOKEN missing",
+  "gguf": "failed: RuntimeError: Failed to save model: "
+}
